@@ -1,0 +1,28 @@
+import { Network, Cctv, KeyRound, Siren, Flame, DoorOpen, House, Phone } from "lucide-react";
+
+export const services = [
+  { slug: "reseaux", title: "Réseaux informatiques", Icon: Network, image: "reseaux.avif",
+    text: "Installation et organisation des infrastructures informatiques pour les entreprises, bureaux et bâtiments.",
+    items: ["Câblage réseau RJ45", "Installation de baies informatiques", "Brassage et organisation des réseaux", "Installation de fibre optique", "Configuration et maintenance réseau"] },
+  { slug: "videosurveillance", title: "Vidéosurveillance", Icon: Cctv, image: "videosurveillance.png",
+    text: "Systèmes de surveillance pour protéger les maisons, commerces et entreprises.",
+    items: ["Caméras IP et analogiques", "Enregistreurs DVR et NVR", "Surveillance à distance", "Détection de mouvement", "Installation et maintenance"] },
+  { slug: "controle-acces", title: "Contrôle d’accès", Icon: KeyRound, image: "controle-acces.avif",
+    text: "Gestion et sécurisation des accès aux bâtiments et locaux professionnels.",
+    items: ["Lecteurs de badges RFID", "Contrôle d’accès biométrique", "Reconnaissance faciale", "Digicodes et claviers", "Interphones et visiophones"] },
+  { slug: "alarmes", title: "Systèmes d’alarme", Icon: Siren, image: "alarmes.avif",
+    text: "Détection et alerte pour renforcer la protection des biens et des personnes.",
+    items: ["Alarmes anti-intrusion", "Détecteurs de mouvement", "Détecteurs d’ouverture", "Sirènes intérieures et extérieures", "Alarmes connectées"] },
+  { slug: "incendie", title: "Sécurité incendie", Icon: Flame, image: "incendie.jpg",
+    text: "Détection et alerte incendie pour une meilleure sécurité des bâtiments.",
+    items: ["Détecteurs de fumée et de chaleur", "Centrales de détection incendie", "Déclencheurs manuels", "Sirènes et avertisseurs", "Maintenance des systèmes incendie"] },
+  { slug: "portes-automatiques", title: "Portes automatiques", Icon: DoorOpen, image: "portes.jpg",
+    text: "Installation et maintenance de systèmes d’ouverture et de fermeture automatiques.",
+    items: ["Portes coulissantes automatiques", "Portes battantes automatiques", "Motorisation de portails", "Portes de garage motorisées", "Barrières automatiques de parking"] },
+  { slug: "domotique", title: "Domotique et Smart Home", Icon: House, image: "domotique.jpg",
+    text: "Automatisation et pilotage intelligent des équipements d’une maison ou d’un bâtiment.",
+    items: ["Commande intelligente de l’éclairage", "Gestion des volets roulants", "Automatisation des portails", "Gestion du chauffage et de la climatisation", "Contrôle à distance via smartphone", "Scénarios et programmations automatiques"] },
+  { slug: "telephonie", title: "Standards téléphoniques", Icon: Phone, image: "telephonie.png",
+    text: "Solutions de communication téléphonique pour les entreprises et les bureaux.",
+    items: ["Standards téléphoniques PABX / IPBX", "Téléphones IP", "Configuration des postes", "Réseaux téléphoniques", "Maintenance et dépannage"] },
+];

@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme {
+  --color-nuit: #0a1f4d;
+  --color-bleu: #0a55d6;
+  --color-orange: #ff8a00;
+  --color-givre: #f3f6fb;
+}

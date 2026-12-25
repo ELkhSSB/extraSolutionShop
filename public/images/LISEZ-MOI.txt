@@ -1,0 +1,1 @@
+Déposez ici : hero.jpg et un fichier par service (voir src/data/services.js).
