@@ -5,8 +5,8 @@ export const company = {
   phone: "212680954712",    // format international, ex. +212XXXXXXXXX
   whatsapp: "212680954712",
   quoteWhatsapp: "212680954712", // reçoit les demandes de devis
-  email: "",
-  address: "",
+  email: "elkhalfisalma83@gmail.com",
+  address: "Casablanca, Maroc",
 };
 export const nav = [
   ["/", "Accueil"], ["/services", "Services"], ["/realisations", "Réalisations"],
