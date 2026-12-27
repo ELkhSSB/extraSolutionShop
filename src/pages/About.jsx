@@ -1,12 +1,12 @@
 import Page, { seo } from "../components/Page";
 import QuoteButton from "../components/QuoteButton";
 
-export const meta = seo("À propos", "Découvrez Extra Solution Shop, sécurité électronique et réseaux au Maroc.");
+export const meta = seo("À propos", "Découvrez Smart Domo Tech, sécurité électronique et réseaux au Maroc.");
 
 const blocks = [
-  ["Présentation", "Extra Solution Shop propose des solutions professionnelles en électricité, réseaux informatiques, sécurité électronique et domotique."],
+  ["Présentation", "Smart Domo Tech propose des solutions professionnelles en électricité, réseaux informatiques, sécurité électronique et domotique."],
   ["Historique et expérience", "[À COMPLÉTER : année de création et parcours]"],
-  ["Mission et valeurs", "Des solutions fiables, un service extra. [À COMPLÉTER : valeurs]"],
+  ["Mission et valeurs", "Technologie & Innovation à votre portée. [À COMPLÉTER : valeurs]"],
   ["Expertise technique", "[À COMPLÉTER : compétences et marques maîtrisées]"],
   ["Secteurs accompagnés", "[À COMPLÉTER : secteurs réellement servis]"],
 ];

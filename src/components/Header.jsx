@@ -15,11 +15,16 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Link to="/" className="flex items-center gap-2 font-extrabold italic text-nuit">
-          <img src="/images/logo.png" alt="" className="h-11 w-auto" />
-          <span>EXTRA <span className="text-bleu">SOLUTION</span> <span className="text-orange">SHOP</span></span>
+        <Link to="/" className="flex shrink-0 items-center gap-3">
+          <img src="/images/logo-sdt2.png" alt="" className="h-12 w-auto sm:h-16" />
+          <span className="font-titre leading-tight">
+            <span className="block text-lg font-bold whitespace-nowrap text-nuit sm:text-xl">
+              Smart <span className="text-[#8b1fd6]">Domo</span> <span className="text-[#0a6fe8]">Tech</span>
+            </span>
+            <span className="hidden text-[11px] text-slate-500 sm:block">{company.slogan}</span>
+          </span>
         </Link>
-        <nav className="hidden gap-6 lg:flex">{links}</nav>
+        <nav className="hidden gap-5 text-sm lg:flex">{links}</nav>
         <div className="hidden items-center gap-4 lg:flex">
           {company.phone && <a href={`tel:${company.phone}`} aria-label="Appeler"><Phone /></a>}
           <QuoteButton />

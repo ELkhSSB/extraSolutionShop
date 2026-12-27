@@ -7,5 +7,5 @@ export default function Page({ title, children }) {
   );
 }
 export const seo = (title, description) => () => [
-  { title: `${title} | Extra Solution Shop` }, { name: "description", content: description },
+  { title: `${title} | Smart Domo Tech` }, { name: "description", content: description },
 ];

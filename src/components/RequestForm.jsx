@@ -52,7 +52,7 @@ export default function RequestForm({ type }) {
         <textarea name="message" rows="5" className={field} required />
       </label>
       {quote && input("budget", "Budget indicatif (facultatif)", { required: false })}
-      <button disabled={status === "sending"} className="rounded-md bg-orange p-3 font-semibold text-nuit disabled:opacity-60">
+      <button disabled={status === "sending"} className="rounded-md rounded-full bg-gradient-to-r from-bleu to-rose p-3 font-bold text-white disabled:opacity-60">
         {status === "sending" ? "Envoi…" : "Envoyer"}
       </button>
       {status === "error" && <p role="alert" className="text-red-700">L’envoi a échoué. Réessayez ou contactez-nous sur WhatsApp.</p>}

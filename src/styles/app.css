@@ -1,7 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Sora:wght@600;700&display=swap");
 @import "tailwindcss";
+
 @theme {
-  --color-nuit: #0a1f4d;
-  --color-bleu: #0a55d6;
-  --color-orange: #ff8a00;
-  --color-givre: #f3f6fb;
+  --color-nuit: #170f2e;
+  --color-bleu: #6a35e8;
+  --color-orange: #c6a6ff;
+  --color-rose: #c23fd9;
+  --color-givre: #f7f5fc;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-titre: "Sora", system-ui, sans-serif;
 }
+h1, h2, h3 { font-family: var(--font-titre); letter-spacing: -0.02em; }
+html { scroll-behavior: smooth; }

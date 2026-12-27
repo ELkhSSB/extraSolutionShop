@@ -1,6 +1,6 @@
 import Page, { seo } from "../components/Page";
 
-export const meta = seo("Réalisations", "Les installations réalisées par Extra Solution Shop.");
+export const meta = seo("Réalisations", "Les installations réalisées par Smart Domo Tech.");
 
 // Ajouter les vraies photos : { title: "…", image: "/images/…" }
 const projects = [];
