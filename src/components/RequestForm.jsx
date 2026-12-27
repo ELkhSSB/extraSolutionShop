@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router";
 import { services } from "../data/services";
+import { company } from "../data/company";
 
 const field = "mt-1 w-full rounded-md border border-slate-300 p-3";
 
-// Formulaire Netlify : type "contact" ou "devis".
+// "devis" : message WhatsApp. "contact" : Netlify Forms.
 export default function RequestForm({ type }) {
   const quote = type === "devis";
   const navigate = useNavigate();
@@ -13,8 +14,25 @@ export default function RequestForm({ type }) {
   const [status, setStatus] = useState("");
   useEffect(() => setService(params.get("service") || ""), [params]);
 
+  function sendWhatsapp(form) {
+    const d = Object.fromEntries(new FormData(form));
+    const lines = [
+      "Bonjour, je souhaite demander un devis.",
+      "",
+      `Nom : ${d.nom}`,
+      d.entreprise ? `Entreprise : ${d.entreprise}` : null,
+      `Téléphone : ${d.telephone}`,
+      `Email : ${d.email}`,
+      `Service : ${services.find((s) => s.slug === d.service)?.title}`,
+      `Besoin : ${d.message}`,
+      d.budget ? `Budget indicatif : ${d.budget}` : null,
+    ].filter((line) => line !== null);
+    window.location.assign(`https://wa.me/${company.quoteWhatsapp}?text=${encodeURIComponent(lines.join("\n"))}`);
+  }
+
   async function submit(e) {
     e.preventDefault();
+    if (quote) return sendWhatsapp(e.target);
     const body = new URLSearchParams(new FormData(e.target)).toString();
     setStatus("sending");
     try {
@@ -33,7 +51,7 @@ export default function RequestForm({ type }) {
   );
 
   return (
-    <form name={type} method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={submit} className="grid gap-4">
+    <form name={type} method="POST" data-netlify={quote ? undefined : "true"} data-netlify-honeypot={quote ? undefined : "bot-field"} onSubmit={submit} className="grid gap-4">
       <input type="hidden" name="form-name" value={type} />
       <p hidden><input name="bot-field" /></p>
       {input("nom", "Nom et prénom", { autoComplete: "name" })}
@@ -53,7 +71,7 @@ export default function RequestForm({ type }) {
       </label>
       {quote && input("budget", "Budget indicatif (facultatif)", { required: false })}
       <button disabled={status === "sending"} className="rounded-md rounded-full bg-gradient-to-r from-bleu to-rose p-3 font-bold text-white disabled:opacity-60">
-        {status === "sending" ? "Envoi…" : "Envoyer"}
+        {status === "sending" ? "Envoi…" : quote ? "Envoyer sur WhatsApp" : "Envoyer"}
       </button>
       {status === "error" && <p role="alert" className="text-red-700">L’envoi a échoué. Réessayez ou contactez-nous sur WhatsApp.</p>}
     </form>

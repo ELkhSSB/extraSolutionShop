@@ -2,10 +2,11 @@
 export const company = {
   name: "Smart Domo Tech",
   slogan: "Technologie & Innovation à votre portée",
-  phone: "+212 680-954712",    // format international, ex. +212XXXXXXXXX
-  whatsapp: "+212 680-954712",
-  email: "elkhalfisalma83@gmail.com",
-  address: "Casablanca, Maroc",
+  phone: "212680954712",    // format international, ex. +212XXXXXXXXX
+  whatsapp: "212680954712",
+  quoteWhatsapp: "212680954712", // reçoit les demandes de devis
+  email: "",
+  address: "",
 };
 export const nav = [
   ["/", "Accueil"], ["/services", "Services"], ["/realisations", "Réalisations"],
